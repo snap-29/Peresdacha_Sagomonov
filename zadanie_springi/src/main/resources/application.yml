@@ -1,0 +1,27 @@
+app:
+  name: Task Manager
+  max-tasks: 10
+  default-priority: MEDIUM
+
+spring:
+  profiles:
+    active: dev
+
+  # Jackson настройки для JSON
+  jackson:
+    default-property-inclusion: non_null
+    serialization:
+      write-dates-as-timestamps: false
+
+# Настройки сервера
+server:
+  port: 8080
+  error:
+    include-message: always
+    include-binding-errors: always
+
+# Логирование
+logging:
+  level:
+    org.springframework.web: INFO
+    org.example: DEBUG

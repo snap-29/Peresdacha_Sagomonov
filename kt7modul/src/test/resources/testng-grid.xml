@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Selenium Grid Test Suite" parallel="tests" thread-count="2">
+
+    <listeners>
+        <listener class-name="org.example.report.GridReportListener"/>
+    </listeners>
+
+    <test name="Chrome Tests on Windows">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="platform" value="WINDOWS"/>
+        <classes>
+            <class name="org.example.tests.GridLoginTest"/>
+            <class name="org.example.tests.GridSearchTest"/>
+            <class name="org.example.tests.GridDynamicElementsTest"/>
+        </classes>
+    </test>
+
+</suite>
